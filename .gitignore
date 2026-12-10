@@ -1,0 +1,6 @@
+jobs/
+.DS_Store
+materials/
+# Task data can be up to 20 GB and is uploaded through the portal, not kept in git. The example's two small files are tracked on purpose.
+*/environment/data/*
+!*/environment/data/.gitkeep
